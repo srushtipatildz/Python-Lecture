@@ -22,17 +22,56 @@
 # result()
 
 # decorator actual function:
+# def decorator(func):
+#     def wrapper():
+#         print("Start")
+#         func()
+#         print("endd")
+#     return wrapper
+# @decorator
+# def greet():
+#     print("hello")
+# @decorator
+# def welcome():
+#     print("welcomeee")
+# greet()
+# welcome()
+
+# With arguments:
+# def decorator(func):
+#     def wrapper(name):
+#         print("start")
+#         func(name)
+#         print("end")
+#     return wrapper
+# @decorator
+# def greet(name):
+#     print("Helloo,",name)
+# greet("srushhhh")
+
+#QCreate a decorator named message_decorator that prints Starting execution
+#before the original function and Execution completed after it.
+#Apply it to a function named display that prints Welcome to Python
+
+def message_decorator(func):
+    def wrapper():
+        print("starting execution")
+        func()
+        print("execution ended")
+
+    return wrapper
+@message_decorator
+def display():
+    print("wlc")
+display()
+
+# 
 def decorator(func):
     def wrapper():
-        print("Start")
+        print("greeting started")
         func()
-        print("endd")
     return wrapper
-@decorator
-def greet():
-    print("hello")
-@decorator
-def welcome():
-    print("welcomeee")
-greet()
-welcome()
+def name(name):
+    print("hello",name)
+name("srush")
+
