@@ -28,3 +28,10 @@ def add(n,m):
     return n+m
 final=reduce(add,numsss)
 print(final)
+
+
+# num=[1,6,44,5]
+# def sq(n):
+#     n*n
+# res=map(sq,num)
+# print(list(res))
